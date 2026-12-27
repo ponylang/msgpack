@@ -2285,19 +2285,19 @@ class \nodoc\ _TestDecodeBinRejects is UnitTest
 
   fun ref apply(h: TestHelper) =>
     // bin_8 rejects bin_16 data
-    _rejects[Array[U8] iso^](
+    _rejects[Array[U8] iso](
       h,
       _FormatName.bin_16(),
       {(b) ? => MessagePackDecoder.bin_8(b)? },
       "bin_8 accepted bin_16")
     // bin_16 rejects bin_8 data
-    _rejects[Array[U8] iso^](
+    _rejects[Array[U8] iso](
       h,
       _FormatName.bin_8(),
       {(b) ? => MessagePackDecoder.bin_16(b)? },
       "bin_16 accepted bin_8")
     // bin_32 rejects bin_8 data
-    _rejects[Array[U8] iso^](
+    _rejects[Array[U8] iso](
       h,
       _FormatName.bin_8(),
       {(b) ? => MessagePackDecoder.bin_32(b)? },
