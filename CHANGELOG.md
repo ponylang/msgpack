@@ -12,6 +12,7 @@ All notable changes this project will be documented in this file. This project a
 
 ### Changed
 
+- Update to work with ponyc 0.79.0 ([PR #102](https://github.com/ponylang/msgpack/pull/102))
 
 ## [0.8.0] - 2026-11-06
 
